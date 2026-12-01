@@ -1,6 +1,6 @@
 {
-  "name": "Store Manager Demo",
-  "short_name": "SM Demo",
+  "name": "Store Manager Demo Staff",
+  "short_name": "Store Manager  Staff",
   "description": "Staff app for Store Manager Demo: till, stock, orders, money and reports",
   "start_url": "./",
   "scope": "./",
