@@ -1,13 +1,13 @@
 {
-  "name": "S&B Fabrics Staff",
-  "short_name": "S&B Staff",
-  "description": "Staff app for S&B Fabrics: till, stock, orders, quotations and invoices",
+  "name": "Store Manager Demo Staff",
+  "short_name": "Store Manager  Staff",
+  "description": "Staff app for Store Manager Demo: till, stock, orders, money and reports",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#f6f4ef",
-  "theme_color": "#2b2b2b",
+  "theme_color": "#2F4A43",
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -22,5 +22,5 @@
       "purpose": "any maskable"
     }
   ],
-  "id": "sandbfabrics-staff"
+  "id": "storemanager-demo-staff"
 }

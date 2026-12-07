@@ -1,6 +1,5 @@
-// Optional: paste your Apps Script web app URL (ending in /exec) between the quotes.
-// Devices then don't need to type the server address when they connect.
-window.SM_DEFAULT_API = '';
+// Server address (Apps Script web app ending in /exec): devices then don't need to type it.
+window.SM_DEFAULT_API = "https://script.google.com/macros/s/AKfycbzXDsLWwkCABj0OaVZT8idu1E8Xw2V4KARoqHSyee43Pz3ejI_g2O5ZULLqoWA0zzPC/exec";
 
-// Optional branding before the first sync (setup screen, colours): e.g. { name: 'S&B Fabrics', color: '#D1217E' }
-window.SM_BRAND = {"name":"S&B Fabrics","color":"#D1217E"};
+// Branding before the first sync (setup screen, colours)
+window.SM_BRAND = {"name": "Store Manager Demo", "color": "#2F4A43"};

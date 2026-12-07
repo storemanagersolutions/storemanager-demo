@@ -1,7 +1,5 @@
-// Online shop settings (only needed when the shop is hosted outside Google, e.g. GitHub Pages).
-// api:   your Apps Script web app URL ending in /exec
-// store: the shop to show when the link has no ?shop=… (e.g. 'ST-01'). Each shop also works with ?shop=ST-02 etc.
+// Online shop settings for Store Manager Demo
 window.SHOP_CONFIG = {
-  api: '',
-  store: ''
+  api: "https://script.google.com/macros/s/AKfycbzXDsLWwkCABj0OaVZT8idu1E8Xw2V4KARoqHSyee43Pz3ejI_g2O5ZULLqoWA0zzPC/exec",
+  store: "ST-01"
 };
